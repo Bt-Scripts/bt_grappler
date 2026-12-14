@@ -1,0 +1,78 @@
+return {
+  jobs = nil,
+  item = 'grappler',
+  key = 'Y',
+
+  fitDistance = 2.5,
+  fitMs = 6000,
+  removeMs = 4000,
+
+  blockedClasses = { 8, 13, 14, 15, 16, 21 },
+
+  barInset = 0.06,
+  barClearance = 0.22,
+  offsets = {
+  },
+
+  propDistance = 150.0,
+  drawDistance = 150.0,
+  deployMs = 1200,
+  armTipClearance = 0.035,
+  netGroundLift = 0.015,
+  followDistance = 60.0,
+  followEaseMs = 60,
+  netShowAt = 0.02,
+  towingArmsPitch = 25.0,
+  sounds = true,
+
+  maxCaptureSpeed = 45.0,
+  maxClosingSpeed = 14.0,
+  captureReach = 8.0,
+  captureDebounceMs = 1000,
+
+  tether = {
+    length = 10.0,
+    snapDistance = 28.0,
+    breakChance = 0,
+    breakCheckMs = 10000,
+    stiffness = 30000.0,
+    damping = 8000.0,
+    maxTension = 45000.0,
+    radius = 0.018,
+    colour = { 255, 196, 0, 255 },
+    rope = {
+      segments = 14,
+      sides = 6,
+      smooth = 2,
+      braidLength = 0.4,
+      iterations = 10,
+      damping = 0.985,
+      lift = 0.025,
+      groundProbesPerFrame = 3,
+      resetDistance = 3.0,
+    },
+  },
+  snapCheckMs = 250,
+
+  winch = {
+    key = 'U',
+    autoOpen = true,
+    lockKey = 'K',
+    reelInKey = 'PAGEDOWN',
+    payOutKey = 'PAGEUP',
+    startLength = 8.0,
+    minLength = 2.0,
+    maxLength = 20.0,
+    startLocked = true,
+    speed = 1.5,
+    holdTimeoutMs = 800,
+    payoutHysteresis = 0.25,
+    tickMs = 100,
+  },
+
+  forceHandbrake = false,
+  capturedMaxSpeed = nil,
+  lockWheel = false,
+  burstTyre = false,
+  npcStop = true,
+}

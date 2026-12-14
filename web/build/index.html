@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tether</title>
+    <script type="module" crossorigin src="./assets/index-DUbonJ73.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-CjkMVgj1.css">
+  </head>
+  <body>
+    <main id="panel" class="tether" hidden>
+      <header class="tether__head">
+        <span class="tether__title" data-i18n="title">Tether</span>
+        <button type="button" id="close" class="tether__close" data-i18n-aria="close" aria-label="Close">&times;</button>
+      </header>
+
+      <section class="tether__readout">
+        <div class="tether__label" data-i18n="length">Rope out</div>
+        <div class="tether__big">
+          <span id="rope-out" class="tether__big-value">0.0 m</span>
+          <span id="rope-max" class="tether__big-max">/ 20.0 m</span>
+        </div>
+        <div class="tether__bar">
+          <div id="rope-fill" class="tether__fill"></div>
+          <div id="rope-mark" class="tether__mark"></div>
+        </div>
+      </section>
+
+      <section class="tether__row">
+        <span class="tether__label" data-i18n="distance">Distance</span>
+        <span id="distance" class="tether__value">0.0 m</span>
+      </section>
+
+      <div class="seg" role="group">
+        <button type="button" id="lock-locked" aria-pressed="false">
+          <span data-i18n="locked">Locked</span> <kbd class="kbd" data-key="lock" hidden></kbd>
+        </button>
+        <button type="button" id="lock-free" aria-pressed="false">
+          <span data-i18n="free">Free spool</span> <kbd class="kbd" data-key="lock" hidden></kbd>
+        </button>
+      </div>
+
+      <section class="tether__reel">
+        <button type="button" id="reel-in" class="btn">
+          <span data-i18n="reelIn">Reel in</span> <kbd class="kbd" data-key="reelIn" hidden></kbd>
+        </button>
+        <button type="button" id="pay-out" class="btn">
+          <span data-i18n="payOut">Pay out</span> <kbd class="kbd" data-key="payOut" hidden></kbd>
+        </button>
+      </section>
+
+      <form id="set-form" class="tether__set">
+        <label for="set-input" class="tether__label" data-i18n="setLength">Set length</label>
+        <div class="tether__set-row">
+          <input id="set-input" type="number" step="0.5" min="0" max="20" inputmode="decimal" />
+          <button type="submit" id="set-btn" class="btn" data-i18n="set">Set</button>
+        </div>
+      </form>
+
+      <button type="button" id="release" class="btn btn--danger" data-i18n="release">Release</button>
+
+      <p id="look-hint" class="tether__hint" data-i18n="lookHint">Hold Alt to look around</p>
+    </main>
+
+  </body>
+</html>
